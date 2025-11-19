@@ -1,0 +1,12 @@
+# Proyecto
+...
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Mi primera página</title>
+  </head>
+  <body>
+    <h1>¡Hola mundo!</h1>
+    <p>Mi página hecha en GitHub Pages ✨</p>
+  </body>
+</html>
